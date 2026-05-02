@@ -1,5 +1,3 @@
-# Commands
-
 The base command is `/dholograms`, aliased to `/dh`. All subcommands require the `dholograms.admin` permission (default: OP).
 
 Full tab-completion is available for every argument of every subcommand.
