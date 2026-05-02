@@ -1,5 +1,3 @@
-# Animations
-
 Animations are applied to **text lines** and tick every server tick (20 times per second), producing smooth real-time effects. They are managed entirely server-side using the `TextDisplay` entity API - no client mods required.
 
 ---
