@@ -4,14 +4,11 @@ dHolograms supports two storage backends. Both store the same data - all hologra
 
 ## YML (Default)
 
-Hologram data is stored as flat YAML files. Each hologram gets its own `.yml` file inside `plugins/dHolograms/holograms/`.
+Hologram data is stored as a flat YAML file. All holograms are stored inside a `.yml` file inside `plugins/dHolograms/`.
 
 ```
 plugins/dHolograms/
-└── holograms/
-    ├── welcome.yml
-    ├── shop_diamond.yml
-    └── tutorial.yml
+└── holograms.yml
 ```
 
 ### Enabling YML
@@ -31,7 +28,7 @@ storage:
 
 ### Notes
 
-- Edits to `.yml` files while the server is running are **not** picked up automatically. Use `/dh reload` after editing files by hand.
+- Edits to the `.yml` file while the server is running are **not** picked up automatically. Use `/dh reload` after editing files by hand.
 - Do not edit files while the server is running to avoid data races.
 
 ---
@@ -79,7 +76,7 @@ For most servers, the defaults are fine. On networks with a shared MySQL host an
 
 ### Fallback Behavior
 
-If MySQL initialization fails (wrong credentials, unreachable host, etc.), dHolograms logs an error and **falls back to YML storage** automatically. This ensures the server stays online even if the database is temporarily unavailable.
+If MySQL initialization fails (wrong credentials, unreachable host, etc.), dHolograms logs an error, and **falls back to YML storage** automatically. This ensures the server stays online even if the database is temporarily unavailable.
 
 ---
 
