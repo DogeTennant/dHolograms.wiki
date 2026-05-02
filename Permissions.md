@@ -8,7 +8,7 @@ dHolograms has three layers of permission control: a global admin node for comma
 |---|---|---|
 | `dholograms.admin` | Full access to all `/dh` commands | OP |
 
-This is the only command permission node. There is intentionally no granular per-subcommand permission system - admins either have full control or none.
+This is the only command permission node.
 
 Assign with your permission plugin:
 ```
