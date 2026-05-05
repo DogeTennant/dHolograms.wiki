@@ -79,9 +79,10 @@ The item is always rendered at its default model. Custom model data and NBT are 
 
 You can add a player's head as a line content or a completely custom head from https://minecraft-heads.com/
 
+```
 /dh addline myhologram item:#SKULL:DogeTennant
 /dh addline myhologram item:#SKULL:texture:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzg2NmJkMmZjN2Y5ZWNjNThkYTAxZDg0NmJmZWU3NTFiODgzYTU2NmVlOGMwZjhjYmViYTRjZTMwOTMxNWJiMSJ9fX0
-
+```
 
 ### Default Behavior
 
